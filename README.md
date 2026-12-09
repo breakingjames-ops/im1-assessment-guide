@@ -22,6 +22,31 @@ Copy [the prompt](prompt.md) into your AI tool. Supply the targets you taught, y
 | --- | --- | --- | --- | --- |
 | Interpret slope in context | Classwork on rates of change | Explain a rate in one setting | Explain a different rate in a new setting | Check the units and that both require interpretation |
 
+## Worked inequality error-analysis pair
+
+**Task for both forms.** Find the wrong step, explain why the inequality sign reverses, and solve.
+
+### Practice
+
+Solve `-3x + 4 ≥ 10`.
+1. `-3x ≥ 6`
+2. `x ≥ -2`
+
+*Practice-only reminder: Multiplying or dividing both sides by a negative number reverses the inequality sign.*
+
+### Final
+
+Solve `-5x + 8 < 43`.
+1. `-5x > 35`
+2. `x < -7`
+
+### Teacher check
+
+- **Practice.** Step 2 is wrong (kept `≥`); subtracting `4` leaves `-3x ≥ 6`, and dividing by `-3` reverses `≥` to `≤`, giving `x ≤ -2`. At the boundary, `x = -2` gives `-3(-2) + 4 = 10` (`≥` holds); `x = 0` gives `4 ≥ 10` (false).
+- **Final.** Step 1 is wrong (reversed `<` to `>`); subtracting `8` keeps `-5x < 35`, and dividing by `-5` reverses `<` to `>`, giving `x > -7`. At the boundary, `x = -7` gives `-5(-7) + 8 = 43` (excluded by `<`); `x = 0` gives `8 < 43` (true).
+
+Both items assess equivalent sign-reversal reasoning across matched two-step operations, varying the wrong step, direction, and values so copied answers fail. Check an actual-size grayscale proof for crisp minus signs, `≥` vs. `<` symbols, and unbroken work space.
+
 ## Check the finished forms
 
 Solve every question and subpart independently, including after revisions. Check that the worked keys match the student forms and account for other valid responses. Print a grayscale proof and inspect graphs, number lines, labels, and writing space at actual size.
